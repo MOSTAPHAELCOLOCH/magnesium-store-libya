@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>شكراً، وصلنا طلبك</title>
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#0E4D4A">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Readex+Pro:wght@400;500;600&family=Tajawal:wght@800&display=swap" rel="stylesheet">
+
+<script>
+  /* ================== الإعدادات ================== */
+  const PIXEL_ID = '1689863905858911';   // ← نفس رقم Meta Pixel اللي في index.html
+  const PRICE    = 139;
+  /* =============================================== */
+
+  if (PIXEL_ID && /^\d+$/.test(PIXEL_ID)) {
+    !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+    n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;
+    n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;
+    t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,
+    document,'script','https://connect.facebook.net/en_US/fbevents.js');
+    fbq('init', PIXEL_ID);
+    fbq('track', 'PageView');
+  }
+</script>
+
+<style>
+  :root{--teal:#0E4D4A;--yellow:#F5B400;--yellow-d:#c48f00;--mint:#EAF5F3;--ink:#16302E;--muted:#4b6663;--line:#d5e7e3}
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{font-family:"Readex Pro",system-ui,sans-serif;font-size:17px;line-height:1.8;color:var(--ink);background:linear-gradient(180deg,var(--mint) 0%,#fff 70%);min-height:100vh;overflow-x:hidden}
+  h1,h2{font-family:"Tajawal",sans-serif;font-weight:800;line-height:1.3}
+  .wrap{max-width:480px;margin:0 auto;padding:40px 20px 48px}
+  .ok{width:88px;height:88px;border-radius:50%;background:var(--teal);color:#fff;display:grid;place-items:center;font-size:46px;margin:0 auto 18px;box-shadow:0 10px 24px rgba(14,77,74,.3)}
+  h1{font-size:36px;text-align:center;margin-bottom:8px;color:var(--teal)}
+  .msg{text-align:center;color:var(--muted);font-size:18px}
+  .card{background:#fff;border-radius:18px;box-shadow:0 2px 8px rgba(14,77,74,.06),0 16px 36px rgba(14,77,74,.12);padding:20px 18px;margin-top:26px}
+  .card h2{font-size:21px;margin-bottom:10px}
+  .row{display:flex;justify-content:space-between;gap:12px;padding:10px 0;border-bottom:1px dashed var(--line)}
+  .row:last-child{border-bottom:0}
+  .row span{color:var(--muted)}
+  .row b{font-weight:600;text-align:left}
+  .row.total b{font:800 26px "Tajawal";color:var(--teal)}
+  .gift{display:flex;align-items:center;gap:10px;background:var(--mint);color:var(--teal);border-radius:14px;padding:10px 14px;margin-top:12px;font-size:15px;font-weight:600}
+  .photo{width:100%;height:auto;aspect-ratio:1;object-fit:contain;border-radius:20px;box-shadow:0 10px 30px rgba(14,77,74,.14);margin-top:22px;background:#fff}
+  .tip{text-align:center;font-size:15px;color:var(--muted);margin-top:18px}
+  .btn{display:flex;align-items:center;justify-content:center;width:100%;min-height:60px;border-radius:16px;background:#fff;color:var(--teal);
+    font:800 18px "Tajawal",sans-serif;text-decoration:none;box-shadow:0 6px 0 #b9d6d1;margin-top:22px}
+  .btn:active{transform:translateY(4px);box-shadow:0 2px 0 #b9d6d1}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="ok"><svg viewBox="0 0 24 24" width="44" height="44" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></div>
+  <h1>شكراً، وصلنا طلبك</h1>
+  <p class="msg">شكراً، وصلنا طلبك. بنتصلوا بيك قريب باش نأكدوا الطلب.</p>
+
+  <div class="card">
+    <h2>ملخص الطلب</h2>
+    <div class="row"><span>الاسم</span><b id="sName">—</b></div>
+    <div class="row"><span>المدينة</span><b id="sCity">—</b></div>
+    <div class="row"><span>العرض</span><b>مغنيزيوم 500 ملغ + جهاز الأكسجين</b></div>
+    <div class="row"><span>الكمية</span><b id="sQty">1</b></div>
+    <div class="row total"><span>المجموع عند الاستلام</span><b id="sTotal">139 د.ل</b></div>
+    <div class="gift"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="8" width="18" height="4" rx="1"/><path d="M12 8v13"/><path d="M19 12v7a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2v-7"/><path d="M7.5 8a2.5 2.5 0 0 1 0-5C10 3 12 8 12 8s2-5 4.5-5a2.5 2.5 0 0 1 0 5"/></svg><span>جهاز قياس الأكسجين والنبض هدية مع كل عرض</span></div>
+  </div>
+
+  <img class="photo" src="img/bundle.jpg" alt="علبة المغنيزيوم وجهاز قياس الأكسجين" width="1080" height="1080">
+
+  <p class="tip">خلي تليفونك قريب منك، المندوب بيتصل بيك قبل التوصيل. الدفع كاش لما يوصلك الطلب.</p>
+  <a class="btn" href="index.html">الرجوع للصفحة الرئيسية</a>
+</div>
+
+<script>
+(function(){
+  const p = new URLSearchParams(location.search);
+  const qty = Math.max(1, Math.min(3, parseInt(p.get('qty'), 10) || 1));
+  const total = qty * PRICE;
+  document.getElementById('sName').textContent = p.get('name') || '—';
+  document.getElementById('sCity').textContent = p.get('city') || '—';
+  document.getElementById('sQty').textContent = qty === 1 ? '1 عرض' : qty + ' عروض';
+  document.getElementById('sTotal').textContent = total + ' د.ل';
+
+  // Purchase: once per order (a refresh does not fire it again)
+  const id = p.get('id');
+  if (window.fbq && id) {
+    const key = 'mg_purchase_' + id;
+    try {
+      if (!localStorage.getItem(key)) {
+        fbq('track', 'Purchase', { value: total, currency: 'LYD', num_items: qty, content_name: 'مغنيزيوم + جهاز الأكسجين' });
+        localStorage.setItem(key, '1');
+      }
+    } catch (_) {
+      fbq('track', 'Purchase', { value: total, currency: 'LYD', num_items: qty });
+    }
+  }
+})();
+</script>
+</body>
+</html>
